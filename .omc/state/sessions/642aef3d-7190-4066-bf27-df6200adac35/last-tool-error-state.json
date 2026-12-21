@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /private/tmp/claude-501/-Users-brian-lab-module-app/642aef3d-7190-4066-bf27-df6200adac35/scratchpad/src; sed -n 1205,1225p kit/plugins/savvy-progress/hooks/register.tsx; echo ====RT; se...",
+  "error": "Exit code 1\n  on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {\n    const f = await read($, flow)\n    if (f === null || e.props.hasSurvey) return next(e)\n    // Draw this row with the other mods' bands beneath it. Claude Code's own placeholder ({ type: 'engine' }) is\n    // never nested: the desktop drops a band that nests it.\n    const drawn = await Promise.resolve(next(e)).catch(() => null)\n    const below = drawn && typeof drawn === 'object' && (drawn as { type?: string })...",
+  "timestamp": "2026-12-21T02:17:30.332Z",
+  "retry_count": 1
+}

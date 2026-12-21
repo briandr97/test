@@ -1,0 +1,242 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1797819224793,
+  "projectRoot": "/Users/brian/lab/module/app",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "requirements.txt"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "pip",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "bakery": {
+      "path": "bakery",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1797819224771,
+      "keyFiles": [
+        "__init__.py",
+        "diagnostics.py",
+        "settings.py",
+        "urls.py",
+        "wsgi.py"
+      ]
+    },
+    "catalog": {
+      "path": "catalog",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1797819224771,
+      "keyFiles": [
+        "__init__.py",
+        "apps.py",
+        "context_processors.py",
+        "models.py",
+        "seeding.py"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 6,
+      "lastAccessed": 1797819224772,
+      "keyFiles": [
+        "request-1.md",
+        "request-2.md",
+        "request-3.md",
+        "rules-1.md",
+        "rules-2.md"
+      ]
+    },
+    "harness": {
+      "path": "harness",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1797819224772,
+      "keyFiles": [
+        "CONTRACT-1.md",
+        "CONTRACT-2.md",
+        "CONTRACT-3.md",
+        "README.md",
+        "__init__.py"
+      ]
+    },
+    "notes": {
+      "path": "notes",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1797819224773,
+      "keyFiles": [
+        "README.md",
+        "keep-1.md",
+        "keep-2.md",
+        "keep-3.md",
+        "problems.md"
+      ]
+    },
+    "reservations": {
+      "path": "reservations",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1797819224774,
+      "keyFiles": [
+        "__init__.py",
+        "apps.py",
+        "models.py",
+        "seeding.py",
+        "status.py"
+      ]
+    },
+    "templates": {
+      "path": "templates",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1797819224775,
+      "keyFiles": [
+        "base.html"
+      ]
+    },
+    "catalog/migrations": {
+      "path": "catalog/migrations",
+      "purpose": "Database migrations",
+      "fileCount": 3,
+      "lastAccessed": 1797819224776,
+      "keyFiles": [
+        "0001_initial.py",
+        "0002_order_orderline.py",
+        "__init__.py"
+      ]
+    },
+    "catalog/tests": {
+      "path": "catalog/tests",
+      "purpose": "Test files",
+      "fileCount": 5,
+      "lastAccessed": 1797819224776,
+      "keyFiles": [
+        "__init__.py",
+        "factories.py",
+        "pages.py"
+      ]
+    },
+    "reservations/migrations": {
+      "path": "reservations/migrations",
+      "purpose": "Database migrations",
+      "fileCount": 2,
+      "lastAccessed": 1797819224776,
+      "keyFiles": [
+        "0001_initial.py",
+        "__init__.py"
+      ]
+    },
+    "reservations/tests": {
+      "path": "reservations/tests",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1797819224777,
+      "keyFiles": [
+        "__init__.py",
+        "flow.py"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "harness/CONTRACT-1.md",
+      "accessCount": 10,
+      "lastAccessed": 1797830770646,
+      "type": "file"
+    },
+    {
+      "path": "notes/keep-1.md",
+      "accessCount": 3,
+      "lastAccessed": 1797828842610,
+      "type": "file"
+    },
+    {
+      "path": "notes/analysis-1.md",
+      "accessCount": 2,
+      "lastAccessed": 1797827325731,
+      "type": "file"
+    },
+    {
+      "path": "catalog/tests/test_1_features.py",
+      "accessCount": 2,
+      "lastAccessed": 1797830747128,
+      "type": "file"
+    },
+    {
+      "path": ".claude/settings.local.json",
+      "accessCount": 1,
+      "lastAccessed": 1797820300180,
+      "type": "file"
+    },
+    {
+      "path": "docs/request-1.md",
+      "accessCount": 1,
+      "lastAccessed": 1797827074724,
+      "type": "file"
+    },
+    {
+      "path": "docs/rules-1.md",
+      "accessCount": 1,
+      "lastAccessed": 1797827075134,
+      "type": "file"
+    },
+    {
+      "path": "notes/problems.md",
+      "accessCount": 1,
+      "lastAccessed": 1797827075633,
+      "type": "file"
+    },
+    {
+      "path": ".claude/skills/analyze-cause/SKILL.md",
+      "accessCount": 1,
+      "lastAccessed": 1797828722611,
+      "type": "file"
+    },
+    {
+      "path": ".claude/skills/feature-tests/SKILL.md",
+      "accessCount": 1,
+      "lastAccessed": 1797830498447,
+      "type": "file"
+    },
+    {
+      "path": "catalog/tests/test_1_problem.py",
+      "accessCount": 1,
+      "lastAccessed": 1797830747397,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
